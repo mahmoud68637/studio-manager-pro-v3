@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EVG Studio Manager Pro</title>
+  <meta name="description" content="نظام إدارة عملاء ودفعات وبلانات ومواعيد تصوير ونشر" />
+  <meta name="theme-color" content="#090607" />
+  <link rel="icon" type="image/png" href="/static/favicon.png" />
+  <link rel="apple-touch-icon" href="/static/favicon.png" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body data-theme="dark">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="القائمة الرئيسية">
+      <div class="brand-card">
+        <img src="/static/logo.png" alt="EVG" class="brand-logo" />
+      </div>
+      <div class="profile-card">
+        <div class="avatar" id="profileAvatar">م</div>
+        <div class="profile-copy">
+          <strong id="profileName">م. محمود سعد</strong>
+          <span id="profileTitle">Senior Graphic Designer | Video Editor</span>
+        </div>
+      </div>
+      <nav class="nav-list">
+        <button class="nav-link is-active" data-route="dashboard" type="button"><span>الرئيسية</span><b>▦</b></button>
+        <button class="nav-link" data-route="clients" type="button"><span>العملاء</span><b>👥</b></button>
+        <button class="nav-link" data-route="payments" type="button"><span>الدفع</span><b>▭</b></button>
+        <button class="nav-link" data-route="shoots" type="button"><span>التصوير</span><b>▣</b></button>
+        <button class="nav-link" data-route="publishes" type="button"><span>النشر</span><b>▤</b></button>
+        <button class="nav-link" data-route="notes" type="button"><span>الملاحظات والبلان</span><b>✎</b></button>
+        <button class="nav-link" data-route="settings" type="button"><span>الإعدادات</span><b>⚙</b></button>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="quickBackup" class="ghost-btn" type="button">تصدير نسخة</button>
+        <button id="quickTheme" class="circle-btn" type="button" title="تبديل الوضع">☾</button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <section id="page" class="page is-loading" aria-live="polite">
+        <div class="loader-card"><span class="loader-dot"></span><p>جاري تحميل النظام...</p></div>
+      </section>
+    </main>
+  </div>
+  <div id="modalRoot" class="modal-root" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

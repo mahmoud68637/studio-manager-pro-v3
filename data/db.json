@@ -1,0 +1,210 @@
+{
+  "profile": {
+    "name": "م. محمود سعد",
+    "title": "Graphic Designer | Video Editor",
+    "avatarUrl": "/static/profile.png"
+  },
+  "budgets": [
+    {
+      "month": "2026-04",
+      "goal": 15000
+    },
+    {
+      "month": "2026-05",
+      "goal": 25000
+    }
+  ],
+  "clients": [
+    {
+      "name": "مستر محمود ابراهيم المايستور",
+      "job": "3 اسبوعيا",
+      "total": 800,
+      "paid": 0,
+      "notes": "شغل مونتاج",
+      "id": "hv3j96y",
+      "createdAt": "2026-04-23T20:33:38.082Z",
+      "avatarUrl": "",
+      "phone": "",
+      "address": "",
+      "link": "",
+      "status": "نشط"
+    },
+    {
+      "name": "عبد المرضي ربيع",
+      "job": "اغاني ",
+      "total": 1600,
+      "paid": 400,
+      "notes": "4 فديوهات في الشهر",
+      "id": "kflueup",
+      "createdAt": "2026-04-22T22:55:37.033Z",
+      "avatarUrl": "",
+      "phone": "",
+      "address": "",
+      "link": "",
+      "status": "نشط"
+    },
+    {
+      "name": "مستر سعيد النجار ",
+      "job": "4فديوهات ",
+      "total": 1400,
+      "paid": 1100,
+      "notes": "باقي 500 شامل الاغلفه ",
+      "id": "kas1c8i",
+      "createdAt": "2026-04-22T22:46:08.893Z",
+      "avatarUrl": "",
+      "phone": "",
+      "address": "",
+      "link": "",
+      "status": "نشط"
+    },
+    {
+      "name": "احمد زين ",
+      "job": "مونتاج الفديو انجليزي ",
+      "total": 350,
+      "paid": 200,
+      "notes": "سعر الفديو 350",
+      "id": "gfosy70",
+      "createdAt": "2026-04-22T22:42:28.994Z",
+      "avatarUrl": "",
+      "phone": "",
+      "address": "",
+      "link": "",
+      "status": "نشط"
+    },
+    {
+      "name": "عادل السيد",
+      "job": "8 فديوهات مونتاج ",
+      "total": 2200,
+      "paid": 1000,
+      "notes": " مونتاج فديوهات تعلميه تاريخ",
+      "id": "jlrbt6o",
+      "createdAt": "2026-04-22T22:41:39.159Z",
+      "avatarUrl": "",
+      "phone": "",
+      "address": "",
+      "link": "",
+      "status": "نشط"
+    },
+    {
+      "name": "روان صابر ",
+      "job": "8 فديوهات مونتاج ",
+      "total": 2500,
+      "paid": 2400,
+      "notes": " مونتاج فديوهات تعلميه ",
+      "id": "w6w179e",
+      "createdAt": "2026-04-22T22:38:44.343Z",
+      "avatarUrl": "",
+      "phone": "",
+      "address": "",
+      "link": "",
+      "status": "نشط"
+    },
+    {
+      "name": "الشيخ محمد بلال ",
+      "job": "مونتاج 8 فديوهات شهريا ",
+      "total": 2000,
+      "paid": 1000,
+      "notes": "هندسه صوتيه ومونتاج",
+      "id": "a0ep9s7",
+      "createdAt": "2026-04-22T22:37:59.356Z",
+      "avatarUrl": "",
+      "phone": "",
+      "address": "",
+      "link": "",
+      "status": "نشط"
+    },
+    {
+      "name": "مستر احمد سعد",
+      "job": "جرافيك + مونتاج",
+      "total": 5000,
+      "paid": 5000,
+      "notes": "شغل جرافيك ومونتاج سنتر ",
+      "id": "qbv07x1",
+      "createdAt": "2026-04-22T22:37:15.002Z",
+      "avatarUrl": "",
+      "phone": "",
+      "address": "",
+      "link": "",
+      "status": "نشط"
+    }
+  ],
+  "shoots": [
+    {
+      "title": "يوم اللخميس الساعه 4",
+      "clientId": "hv3j96y",
+      "date": "2026-04-24T00:00:00.000Z",
+      "location": "بنها، Qism Banha, Banha, Egypt",
+      "notes": "مونتاج",
+      "done": false,
+      "id": "i5yrjab"
+    },
+    {
+      "title": "يوم الجمعه الساعه 3 ونص ",
+      "clientId": "kflueup",
+      "date": "2026-04-24T00:00:00.000Z",
+      "location": "بنها، Qism Banha, Banha, Egypt",
+      "notes": "مونتاج",
+      "done": false,
+      "id": "wdxem3c"
+    },
+    {
+      "title": "يوم الجمعه الساعه 6",
+      "clientId": "kas1c8i",
+      "date": "2026-04-24T00:00:00.000Z",
+      "location": "بنها، Qism Banha, Banha, Egypt",
+      "notes": "مونتاج",
+      "done": false,
+      "id": "vwmxz5h"
+    },
+    {
+      "title": "يوم السبت الساعه 10",
+      "clientId": "qbv07x1",
+      "date": "2026-04-25T00:00:00.000Z",
+      "location": "بنها، Qism Banha, Banha, Egypt",
+      "notes": "مونتاج",
+      "done": false,
+      "id": "l7faik5"
+    },
+    {
+      "title": "يوم السبت الساعه 8",
+      "clientId": "jlrbt6o",
+      "date": "2026-04-25T00:00:00.000Z",
+      "location": "بنها، Qism Banha, Banha, Egypt",
+      "notes": "مونتاج",
+      "done": false,
+      "id": "h8w7of4"
+    },
+    {
+      "title": "يوم الاحد الساعه 8",
+      "clientId": "a0ep9s7",
+      "date": "2026-04-26T00:00:00.000Z",
+      "location": "بنها، Qism Banha, Banha, Egypt",
+      "notes": "مونتاج",
+      "done": false,
+      "id": "vfvaej2"
+    },
+    {
+      "title": "يوم الخميس الساعه 8",
+      "clientId": "w6w179e",
+      "date": "2026-04-23T00:00:00.000Z",
+      "location": "بنها، Qism Banha, Banha, Egypt",
+      "notes": "مونتاج",
+      "done": false,
+      "id": "vyzzvqh"
+    },
+    {
+      "title": "يوم الجمعه الساعه 8",
+      "clientId": "gfosy70",
+      "date": "2026-04-24T00:00:00.000Z",
+      "location": "بنها، Qism Banha, Banha, Egypt",
+      "notes": "مونتاج",
+      "done": false,
+      "id": "lzblsqj"
+    }
+  ],
+  "publishes": [],
+  "settings": {
+    "theme": "dark"
+  },
+  "plans": []
+}
